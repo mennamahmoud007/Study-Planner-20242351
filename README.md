@@ -1,18 +1,70 @@
-## Getting Started
+# 📚 Study Planner - Java Project
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## 📌 Project Description
+This project is a simple **Study Planner system** implemented using Java.  
+It allows users to create subjects, add study sessions, and calculate total study hours for each subject.
 
-## Folder Structure
+The main goal of this project is to practice Object-Oriented Programming (OOP) concepts such as:
 
-The workspace contains two folders by default, where:
+- Classes and Objects
+- Constructors
+- Encapsulation
+- Methods
+- Arrays / ArrayList
+- Loops
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+---
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## ⚙️ Features
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+- Create a new subject
+- Add study sessions (number of hours)
+- Calculate total study hours per subject
+- Count number of study sessions
+- Simple and clear console-based interaction
 
-## Dependency Management
+---
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## 🏗️ Project Structure
+
+### 1️⃣ Subject Class
+- Stores subject name
+- Stores study sessions
+- Calculates total hours
+- Returns number of sessions
+
+### 2️⃣ Main Class
+- Handles user input
+- Creates objects
+- Displays results
+
+---
+
+## 🧠 How It Works
+
+1. The user creates a subject.
+2. Study sessions (hours) are added.
+3. The program calculates:
+   - Total study hours
+   - Number of sessions
+4. The results are displayed to the user.
+
+---
+
+## 🎯 Learning Outcome
+
+By completing this project, I practiced:
+
+- Designing a simple system using OOP
+- Working with arrays / ArrayList
+- Writing clean and organized methods
+- Structuring a small Java console project
+
+---
+
+## 🚀 Future Improvements
+
+- Support multiple subjects
+- Store data in files
+- Add average study time calculation
+- Improve user interface
